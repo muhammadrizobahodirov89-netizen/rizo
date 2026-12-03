@@ -1,0 +1,6 @@
+{
+  "name": "Rizo.uz",
+  "description": "Rizo.uz — O'zbekiston bo'ylab 1 kunda bepul yetkazib berish va qulay muddatli to'lovga ega zamonaviy onlayn bozor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
